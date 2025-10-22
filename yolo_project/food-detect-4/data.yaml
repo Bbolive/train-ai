@@ -1,0 +1,14 @@
+names:
+- Chicken_rice
+- noodle
+- omelet
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: food-detect-qdnvk
+  url: https://universe.roboflow.com/sarann/food-detect-qdnvk/dataset/4
+  version: 4
+  workspace: sarann
+test: ../test/images
+train: ../train/images
+val: ../valid/images
